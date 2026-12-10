@@ -85,6 +85,7 @@ If you clone the project source code, before running the examples, please run `p
 - [Parallel Search MCP](./examples/parallel-search.md): Free web search and page fetching
 - [deed.page MCP](./examples/deed-page.md): Publish HTML pages to public URLs without an account
 - [Local code MCP](./examples/sem-code.md): Read-only entity lookup through a self-hosted Sem HTTP preview
+- [Floo MCP](./examples/agent_floo_mcp.py): Build and run production web apps with hosting, Postgres, auth, scheduled jobs and storage
 - [Text2SQL](./examples/agent_text2sql.py): Build an agent with Text2SQL
 - [Workflow](./examples/agent_workflow.py): Custom Agent Workflows
 - [Evaluation](./examples/agent_evaluation.py): Evaluate an AI Agent
